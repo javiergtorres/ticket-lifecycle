@@ -3,7 +3,7 @@
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
-<h1>osTicket - Ticket Lifecycle</h1>
+
 This tutorial outlines a ticket lifecycle from creation to completion on the ticketing system osTicket.<br />
 
 
@@ -11,14 +11,23 @@ This tutorial outlines a ticket lifecycle from creation to completion on the tic
 
 <h2>Environments and Technologies Used</h2>
 
-- Microsoft Azure (Virtual Machines/Compute)
+- Microsoft Azure
+
+   Microsoft Azure is Microsoft's cloud computing platform. It lets businesses, developers, and individuals use Microsoft's internet-based computing services instead of having to buy and maintain their own physical servers and IT infrastructure.
+
+Think of Azure as renting computers, storage, databases, and software over the internet from Microsoft.
+
 - Remote Desktop
-- Internet Information Services (IIS)
+
+  Remote Desktop is a technology that allows you to access and control another computer from a different location using the internet or a network.
+
+Basically, it's like sitting in front of another computer even though you're physically somewhere else.
+
 
 <h2>Operating Systems Used </h2>
 
 - Windows 11
-- Garuda Linux</b> 
+- Garuda Linux (Linux is a free and open source operating software and there are different distributions of Linux, aka versions. Garuda is a distribution of Linux that I prefer to use)
 
 <h2> Objective</h2>
 
