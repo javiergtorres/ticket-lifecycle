@@ -44,6 +44,15 @@ After the ticket is created I’ll login as a Help Desk technician (IT person). 
 <h2> Login to Microsoft Azure, get Windows 11 virtual machine login information</h2>
 
 <p>
+  <img width="1580" height="822" alt="logging-in-to-microsoft-azure" src="https://github.com/user-attachments/assets/9abdecd4-a79e-4413-a540-d309c047d940" />
+
+</p>
+
+<p>
+  First, I'm going to login in to Microsoft Azure using this link:  https://portal.azure.com. This is the first screen I see after logging in. From here, near the top of the screen where it says "Azure Services" it says "Virtual Machines". I'll click that to go to the virtual machine that I have already created beforehand. 
+</p>
+
+<p>
 <img width="1901" height="930" alt="gettingipaddressfrom-osticket-vm" src="https://github.com/user-attachments/assets/756917c3-13d3-4a5f-8eba-423c52387f46" />
 
 </p>
