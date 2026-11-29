@@ -59,7 +59,9 @@ First thing, I created a Windows 11 virtual machine in Microsoft Azure. I'll nee
 
 </p>
 <p>
-The software I'm using on my laptop is Garuda Linux. Here you can see I'm using Remmina, a Remote Desktop Protocol application, one of the main options for using RDP on Linux. All I need is to punch in the public IP address of the virtual machine, username,and password in the correct fields. From here I'll connect to the Windows 11 virtual machine by pressing the connect button.
+The software I'm using on my laptop is Garuda Linux. Here you can see I'm using Remmina, a Remote Desktop Protocol application, one of the main options for using RDP on Linux.
+  
+  To connect to the virtual machine (osticket-vm), I need to enter a name for the connection profile. I have named the connection name "osticket-vm" to keep things simple. Worth noting, if you're using remote desktop to connect to a Windows computer, the protocol will always be RDP. So, next to "Protocol" there is a drop down menu. I have selected "RDP: Remote Desktop Protocol" since I'm connecting to a Windows 11 virtual machine. From there next to where it says "Server", you type in the public IP address of the machine you want to connect to. Next you type in the username and password in the corresponding fields. From here I'll connect to the Windows 11 virtual machine by pressing the connect button.
 </p>
 <br />
 
