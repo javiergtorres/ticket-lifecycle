@@ -109,7 +109,9 @@ Here you can see the portal screen for an End User to create a ticket.
 </p>
 
 <p>
-  From here, I'll login as John, a Help Desk technician, observe the ticket, and work it to completion
+  From here, I'll login as John, a Help Desk technician into the Agent portal. The scenario is I'm just getting to work and logging in to my work computer.
+   
+   I'll observe the ticket and work it to completion, if however the issue is above my knowledge and understanding or if the issue is meant for a specific department, I'll forward the ticket to a department better equipped to solve the business issue.
 </p>
 
 <p>
