@@ -214,7 +214,7 @@ Here you can see the portal screen for an End User to create a ticket.
 </p>
 
 <p>
-  Here I'm on the login portal screen for Admin/Agents. I'll login as Jane in the SysAdmin department.
+  Here I'm on the login portal screen for Admin/Agents. I'll login as Jane in the SysAdmin department. The scenario is now Jane is just getting to work and logging in to her work computer.
 </p>
 
 <p>
