@@ -72,7 +72,7 @@ The software I'm using on my laptop is Garuda Linux. Here you can see I'm using 
 
 </p>
 <p>
-Here you can see the portal screen for an End User. From here click "Open New Ticket".
+Here you can see the portal screen for an End User to create a ticket. This is the link that took me to that screen "http://localhost/osTicket", which only works on this virtual machine because osTicket has already been installed and configured beforehand. For this lab though, the focus will only be an end User creating a ticket and an Agent observing and working the ticket to completion.  From here click "Open New Ticket".
 </p>
 
 <p>
