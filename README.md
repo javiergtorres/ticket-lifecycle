@@ -85,7 +85,9 @@ Here you can see the portal screen for an End User to create a ticket.
 </p>
 
 <p>
-  As Karen, I'm filling out my info. Describing the issue as best as I can. After that I'll click "Create Ticket"
+  As Karen, I'm filling out my info.  I'm also describing the business issue as best as I can, the scenario is an employee at a bank is creating a ticket and someone from the IT department will work on the issue until the issue is resolved, during that process comments and updates will be made to the ticket.
+   
+   After that I'll click "Create Ticket"
 </p>
 
 <p>
