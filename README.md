@@ -23,6 +23,12 @@ Think of Azure as renting computers, storage, databases, and software over the i
 
 Basically, it's like sitting in front of another computer even though you're physically somewhere else.
 
+- osTicket system
+
+  osTicket is a free, open-source help desk and ticketing system used by IT support teams to manage, track, and resolve technical problems reported by employees or customers.
+
+Basically, osTicket is a system where people submit IT problems, and IT support technicians receive, manage, and resolve those problems through tickets.
+
 
 <h2>Operating Systems Used </h2>
 
