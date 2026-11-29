@@ -154,6 +154,8 @@ Here you can see the portal screen for an End User to create a ticket.
 <p>
   After that, I noticed the SLA plan hasn't been set. I'll set it to: Sev-A. The reason is because this is a business critical issue and needs to be resolved ASAP. 
 
+  In this pretend example, Sev-A dictates that once the ticket has been created it has 1 hour to be completed until it is considered overdue. Also, if need be, the ticket can be worked on outside of business hours 24/7 until completion. 
+
   For this, next to "SLA Plan", it says "Default SLA". I'll click that, set the SLA Plan to Sev-A and explain why. Then I'll click "Update".
 </p>
 
