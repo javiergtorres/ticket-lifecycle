@@ -120,7 +120,7 @@ Here you can see the portal screen for an End User to create a ticket.
 </p>
 
 <p>
-  Here, on the home screen as John, I can see the ticket that Karen has created. I'll click it to open it and observe the ticket
+  Here, on the home screen as John, I can see the ticket that Karen has created. I'll click it to open it and observe the ticket.
 </p>
 
 <p>
@@ -134,7 +134,7 @@ Here you can see the portal screen for an End User to create a ticket.
 </p>
 
 <p>
-  From here, I contacted Karen, and verified what's going on and the severity of the issue. First thing I'll do is change the priority of the ticket.
+  From here,in this pretend example I contacted Karen either by phone or more likely sent a message through a business messaging system. Usually you want to reach out to the person who made the ticket to get as much information as possible so you have the best chance to understand and resolve the issue. Once I've  verified what's going on and the severity of the issue, first thing I'll do is change the priority of the ticket since I noticed that hasn't been set. There will be times when a ticket pops up that hasn't been fully filled out.
 </p>
 
 <p>
